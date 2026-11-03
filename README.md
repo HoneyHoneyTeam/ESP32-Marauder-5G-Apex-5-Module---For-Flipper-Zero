@@ -136,7 +136,7 @@ With the V2 board, the GPIO configuration on the Flipper Zero matches the defaul
 The GPIO settings should appear as shown below, which are the default values. Unless these settings have been modified previously, there is nothing you need to change before using the V2 board.
 
 - 🔸  CC1101 SPI: Default 4
-- 🔸  NRF24 SPI: Extra 7
+- 🔸  NRF24 SPI: Default 4
 - 🔸  ESP32 / ESP8266 UART: **Default 13, 14**
 - 🔸  NMEA GPS UART: **Extra 15, 16**
 
